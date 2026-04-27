@@ -1,0 +1,502 @@
+/* ======================================================
+   GLOBAL STYLES
+====================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f8fb;
+  color: #1f2937;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* ======================================================
+   LAYOUT
+====================================================== */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ======================================================
+   COMMON CARD
+====================================================== */
+.card,
+.prediction-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ======================================================
+   HOME PAGE
+====================================================== */
+.home-hero {
+  text-align: center;
+  padding: 70px 35px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border-radius: 18px;
+}
+
+.home-hero h1 {
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+.home-hero p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.home-section {
+  margin-top: 65px;
+}
+
+.home-section h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 30px;
+}
+
+/* Three column grid */
+.three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Info cards */
+.info-card,
+.metric-card {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.metric-card h3 {
+  font-size: 26px;
+  color: #2563eb;
+}
+
+/* Text center */
+.center-text {
+  max-width: 850px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* Technologies */
+.tech-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.tech-grid span {
+  background: #e0e7ff;
+  padding: 12px 22px;
+  border-radius: 22px;
+  font-weight: 500;
+}
+
+/* ======================================================
+   FORM & PREDICTION PAGE
+====================================================== */
+.form-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Primary button */
+.primary-btn {
+  margin-top: 26px;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ======================================================
+   RESULT CARD
+====================================================== */
+.result-high {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.result-low {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+footer {
+  text-align: center;
+  padding: 22px;
+  margin-top: 60px;
+  background-color: #e3f2fd;
+  font-size: 14px;
+}
+
+/* ======================================================
+   RESPONSIVE DESIGN
+====================================================== */
+@media (max-width: 900px) {
+  .three-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero h1 {
+    font-size: 32px;
+  }
+
+  .home-section h2 {
+    font-size: 26px;
+  }
+}
+
+/* ======================================================
+   HOME PAGE – PROFESSIONAL HEALTHCARE STYLE
+====================================================== */
+
+/* HERO SECTION */
+.home-hero {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 80px 40px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.home-hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.home-hero p {
+  font-size: 19px;
+  max-width: 850px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* HOW IT WORKS */
+.home-section {
+  margin-top: 80px;
+}
+
+.home-section h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.info-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.info-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+/* METRICS */
+.metric-card {
+  background: linear-gradient(180deg, #ffffff, #f0f5ff);
+  border-radius: 18px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.metric-card h3 {
+  font-size: 28px;
+  color: #1e40af;
+}
+
+.metric-card p {
+  font-size: 15px;
+}
+
+/* WHY SECTION */
+.center-text {
+  max-width: 900px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* TECHNOLOGY BADGES */
+.tech-grid {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.tech-grid span {
+  background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 600;
+  color: #1e40af;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .three-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero h1 {
+    font-size: 34px;
+  }
+}
+
+/* ================= DARK MODE ================= */
+.dark body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark .card,
+.dark .prediction-card {
+  background-color: #1e293b;
+  color: #e5e7eb;
+}
+
+.dark nav {
+  background-color: #020617;
+}
+
+.dark .home-hero {
+  background: linear-gradient(135deg, #020617, #1e293b);
+}
+
+.dark .metric-card,
+.dark .info-card {
+  background-color: #1e293b;
+}
+
+/* ================= NAVBAR (FINAL) ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* LEFT */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  color: #2563eb;
+  font-size: 22px;
+}
+
+.navbar-logo {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e40af;
+  letter-spacing: 0.5px;
+}
+
+/* RIGHT */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+/* LINKS */
+.navbar-right a {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2937;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+/* ACTIVE LINK */
+.navbar-right a.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* HOVER UNDERLINE */
+.navbar-right a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #2563eb;
+  transition: width 0.3s ease;
+}
+
+.navbar-right a:hover::after {
+  width: 100%;
+}
+
+/* THEME BUTTON */
+.theme-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 768px) {
+  .navbar-right {
+    position: absolute;
+    top: 64px;
+    right: 20px;
+    background: white;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    display: none;
+  }
+
+  .navbar-right.open {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+/* ================= DARK MODE ================= */
+body.dark .navbar {
+  background-color: #020617;
+  border-bottom-color: #334155;
+}
+
+body.dark .navbar-logo,
+body.dark .navbar-right a {
+  color: #e5e7eb;
+}
+
+body.dark .logo-icon {
+  color: #60a5fa;
+}
+
+body.dark .navbar-right a.active {
+  color: #60a5fa;
+}
+
+body.dark .theme-btn {
+  background: #1e293b;
+}
