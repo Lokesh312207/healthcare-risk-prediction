@@ -1,0 +1,123 @@
+/* CARD */
+
+.health-score-card{
+
+  width:100%;
+
+  margin-top:40px;
+
+  padding:40px;
+
+  border-radius:30px;
+
+  background:#132238;
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* TITLE */
+
+.health-score-card h2{
+
+  color:white;
+
+  font-size:2.2rem;
+
+  margin-bottom:30px;
+}
+
+/* CHART */
+
+.health-chart{
+
+  position:relative;
+
+  width:320px;
+
+  height:320px;
+
+  margin:auto;
+}
+
+/* CENTER */
+
+.score-center{
+
+  position:absolute;
+
+  top:50%;
+
+  left:50%;
+
+  transform:
+  translate(-50%,-50%);
+}
+
+/* PERCENTAGE */
+
+.score-center h1{
+
+  color:white;
+
+  font-size:3rem;
+
+  font-weight:700;
+}
+
+/* TEXT */
+
+.health-score-card p{
+
+  margin-top:20px;
+
+  color:#cbd5e1;
+
+  font-size:1.1rem;
+}
+
+/* LIGHT MODE */
+
+[data-theme="light"] .health-score-card{
+
+  background:white;
+
+  border:1px solid #dbeafe;
+}
+
+[data-theme="light"] .health-score-card h2{
+
+  color:#111827;
+}
+
+[data-theme="light"] .score-center h1{
+
+  color:#111827;
+}
+
+[data-theme="light"] .health-score-card p{
+
+  color:#475569;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .health-chart{
+
+    width:260px;
+
+    height:260px;
+  }
+
+  .score-center h1{
+
+    font-size:2.3rem;
+  }
+
+}

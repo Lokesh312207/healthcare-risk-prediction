@@ -1,0 +1,109 @@
+.settings-section{
+
+  margin-top:40px;
+}
+
+.settings-header{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  margin-bottom:30px;
+}
+
+.settings-icon{
+
+  color:var(--primary);
+
+  font-size:1.8rem;
+}
+
+.settings-header h2{
+
+  color:var(--text);
+}
+
+/* GRID */
+
+.settings-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:25px;
+}
+
+/* CARD */
+
+.settings-card{
+
+  background:var(--card);
+
+  border:1px solid var(--border);
+
+  border-radius:25px;
+
+  padding:30px;
+
+  box-shadow:0 10px 30px var(--shadow);
+
+  transition:0.4s;
+}
+
+.settings-card:hover{
+
+  transform:translateY(-8px);
+}
+
+.set-icon{
+
+  font-size:2rem;
+
+  color:var(--primary);
+
+  margin-bottom:20px;
+}
+
+.danger-icon{
+  color:#ff5252;
+}
+
+.settings-card h3{
+
+  margin-bottom:15px;
+
+  color:var(--text);
+}
+
+.settings-card p{
+
+  color:var(--para);
+
+  margin-bottom:20px;
+
+  line-height:1.7;
+}
+
+.settings-card button{
+
+  padding:12px 20px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:linear-gradient(
+    135deg,
+    #ff5252,
+    #ff1744
+  );
+
+  color:white;
+
+  cursor:pointer;
+}

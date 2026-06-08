@@ -1,86 +1,176 @@
-import { motion } from "framer-motion";
-import "../styles/home.css";
-import { Link } from "react-router-dom";
-import BottomNav from "../components/BottomNav";
+import React from "react";
+
 import {
   FaHeartbeat,
-  FaShieldAlt,
-  FaPlusSquare,
-  FaCheckCircle
+  FaChartLine,
+  FaUserMd
 } from "react-icons/fa";
 
-export default function Home() {
+import {
+  useNavigate
+} from "react-router-dom";
+
+import Navbar from "../components/Navbar";
+
+import "../styles/home.css";
+
+function Home({
+
+  theme,
+  setTheme
+
+}) {
+
+  const navigate = useNavigate();
+
   return (
-    <div className="container">
 
-      {/* ===== HERO CARD WRAPPER ===== */}
-      <div className="hero-wrapper">
-        <motion.div
-          className="hero-card"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-        >
-          {/* Badge */}
-          <div className="pill-badge">
-            <FaHeartbeat /> Next-Gen AI Analysis
-          </div>
+    <>
 
-          {/* Title */}
-          <h1>Predicting Tomorrow's Health, <br /> Today.</h1>
+      {/* NAVBAR */}
 
-          {/* Subtext */}
+      <Navbar
+        theme={theme}
+        setTheme={setTheme}
+      />
+
+      {/* HERO */}
+
+      <section className="hero">
+
+        <div className="overlay"></div>
+
+        <div className="hero-content">
+
+          <h1>
+            AI Healthcare Risk Prediction
+          </h1>
+
           <p>
-            Leverage advanced AI to detect disease risks before symptoms appear.
-            Professional-grade analytics at your fingertips.
+            Predict diseases early using machine learning
           </p>
 
-          {/* Buttons */}
-          <div className="hero-actions">
-            <Link to="/predict">
-              <button className="btn-primary">Get Started Now</button>
-            </Link>
-            <Link to="/about">
-              <button className="btn-glass">Learn More</button>
-            </Link>
-          </div>
-        </motion.div>
-      </div>
+          <button
 
-      {/* ===== STATS CARDS ===== */}
-      <motion.section
-        className="stats-section"
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.3, duration: 0.6 }}
+            className="btn"
+
+            onClick={() =>
+              navigate("/predict")
+            }
+
+          >
+
+            Get Started
+
+          </button>
+
+        </div>
+
+      </section>
+
+      {/* FEATURES */}
+
+      <section
+        className="features"
+        id="about"
       >
-        {/* Card 1: Clinics */}
-        <div className="stat-card">
-          <div className="stat-header">
-            <FaPlusSquare /> Clinics Trusted
+
+        <h2>
+          Why Choose Our System?
+        </h2>
+
+        <div className="feature-grid">
+
+          {/* CARD 1 */}
+
+          <div className="card">
+
+            <FaHeartbeat className="icon" />
+
+            <h3>
+              Fast Prediction
+            </h3>
+
+            <p>
+              Instant AI-based health prediction results.
+            </p>
+
           </div>
-          <div className="stat-value-row">
-            <span className="stat-value">500+</span>
-            <span className="growth-badge">+12% MoM</span>
+
+          {/* CARD 2 */}
+
+          <div className="card">
+
+            <FaChartLine className="icon" />
+
+            <h3>
+              Accurate Analysis
+            </h3>
+
+            <p>
+              Trained on real healthcare datasets.
+            </p>
+
           </div>
+
+          {/* CARD 3 */}
+
+          <div className="card">
+
+            <FaUserMd className="icon" />
+
+            <h3>
+              User Friendly
+            </h3>
+
+            <p>
+              Simple and modern healthcare dashboard UI.
+            </p>
+
+          </div>
+
         </div>
 
-        {/* Card 2: Security */}
-        <div className="stat-card">
-          <div className="stat-header">
-            <FaShieldAlt /> Data Security
+      </section>
+
+      {/* STEPS */}
+
+      <section className="steps">
+
+        <h2>
+          How It Works
+        </h2>
+
+        <div className="step-grid">
+
+          <div>
+            1️⃣ Enter Details
           </div>
-          <div className="stat-value-row">
-            <span className="stat-value">HIPAA</span>
-            <span className="secure-badge">100% Secure</span>
+
+          <div>
+            2️⃣ Predict Disease Risk
           </div>
+
+          <div>
+            3️⃣ View Analytics Dashboard
+          </div>
+
         </div>
-      </motion.section>
 
-      {/* ===== BOTTOM NAV (Key Features) ===== */}
-      <BottomNav />
+      </section>
 
-    </div>
+      {/* FOOTER */}
+
+      <footer className="footer">
+
+        <p>
+          © 2026 AI Healthcare Prediction System
+        </p>
+
+      </footer>
+
+    </>
   );
 }
 
+export default Home;

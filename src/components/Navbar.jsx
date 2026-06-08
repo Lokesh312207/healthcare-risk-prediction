@@ -1,100 +1,200 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
-import { FaShieldAlt } from "react-icons/fa";
+import React from "react";
 
-export default function Navbar() {
+import {
+
+  Link,
+  useLocation
+
+} from "react-router-dom";
+
+import {
+
+  FaHeartbeat,
+  FaSun,
+  FaMoon
+
+} from "react-icons/fa";
+
+import "../styles/Navbar.css";
+
+function Navbar({
+
+  theme,
+  setTheme
+
+}) {
+
+  const location =
+    useLocation();
+
+  /* LOGOUT */
+
+  const handleLogout = ()=>{
+
+    /* CLEAR STORAGE */
+
+    localStorage.removeItem(
+      "isLoggedIn"
+    );
+
+    localStorage.removeItem(
+      "user"
+    );
+
+    /* REDIRECT */
+
+    window.location.href = "/";
+  };
+
   return (
+
     <nav className="navbar">
-      {/* LEFT: LOGO */}
-      <div className="navbar-left">
-        <div className="logo-icon-container">
-          <FaShieldAlt className="logo-icon" />
-        </div>
-        <span className="navbar-logo">Predictive Health</span>
+
+      {/* LOGO */}
+
+      <div className="logo">
+
+        <FaHeartbeat />
+
+        <h2>
+          HealthPredict
+        </h2>
+
       </div>
 
-      {/* RIGHT: ACTIONS */}
-      <div className="navbar-right">
-        <Link to="/" className="nav-link">Home</Link>
-        <Link to="/predict" className="nav-link">Analyze Risk</Link>
-        <Link to="/about" className="nav-link">About Us</Link>
-      </div>
+      {/* RIGHT SECTION */}
 
-      <style>{`
-        .navbar {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          padding: 1rem 2rem;
-          background: white;
-          max-width: 1200px;
-          margin: 0 auto;
-        }
+      <div className="nav-right-section">
 
-        .navbar-left {
-          display: flex;
-          align-items: center;
-          gap: 12px;
-        }
+        {/* LINKS */}
 
-        .logo-icon-container {
-          background: #eff6ff;
-          width: 36px;
-          height: 36px;
-          border-radius: 8px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
+        <ul className="nav-links">
 
-        .logo-icon {
-          color: #1e3a8a; /* Dark Blue */
-          font-size: 18px;
-        }
+          <li>
 
-        .navbar-logo {
-          font-family: 'Inter', sans-serif;
-          font-weight: 800;
-          color: #0f172a;
-          font-size: 1.1rem;
-          letter-spacing: -0.02em;
-        }
+            <Link
 
-        .navbar-right {
-          display: flex;
-          align-items: center;
-          gap: 24px;
-        }
+              to="/home"
 
-        .nav-link {
-          font-weight: 600;
-          color: #475569;
-          font-size: 0.95rem;
-          text-decoration: none;
-        }
+              className={
+                location.pathname === "/home"
+                ? "active"
+                : ""
+              }
 
-        .demo-btn {
-          background: #1e3a8a;
-          color: white;
-          padding: 8px 20px;
-          border-radius: 20px;
-          font-weight: 600;
-          font-size: 0.9rem;
-          border: none;
-          cursor: pointer;
-          transition: background 0.2s;
-        }
+            >
+              Home
+            </Link>
 
-        .demo-btn:hover {
-          background: #172554;
-        }
+          </li>
 
-        @media (max-width: 600px) {
-          .navbar {
-            padding: 1rem;
+          <li>
+
+            <Link
+
+              to="/about"
+
+              className={
+                location.pathname === "/about"
+                ? "active"
+                : ""
+              }
+
+            >
+              About
+            </Link>
+
+          </li>
+
+          <li>
+
+            <Link
+
+              to="/predict"
+
+              className={
+                location.pathname === "/predict"
+                ? "active"
+                : ""
+              }
+
+            >
+              Predict
+            </Link>
+
+          </li>
+
+          <li>
+
+            <Link
+
+              to="/dashboard"
+
+              className={
+                location.pathname === "/dashboard"
+                ? "active"
+                : ""
+              }
+
+            >
+              Dashboard
+            </Link>
+
+          </li>
+
+        </ul>
+
+        {/* LOGOUT */}
+
+        <button
+
+          className="logout-btn"
+
+          onClick={handleLogout}
+
+        >
+
+          Logout
+
+        </button>
+
+        {/* THEME */}
+
+        <button
+
+          className="theme-btn"
+
+          onClick={()=>
+
+            setTheme(
+
+              theme === "dark"
+              ? "light"
+              : "dark"
+            )
           }
-        }
-      `}</style>
+
+        >
+
+          {
+
+            theme === "dark"
+
+            ?
+
+            <FaSun />
+
+            :
+
+            <FaMoon />
+          }
+
+        </button>
+
+      </div>
+
     </nav>
   );
 }
+
+export default Navbar;

@@ -55,3 +55,21 @@ export default function ResultCard({ result, probability }) {
     </motion.div>
   );
 }
+    <motion.div
+  className="cards"
+  initial={{ opacity: 0 }}
+  whileInView={{ opacity: 1 }}
+  transition={{ duration: 1 }}
+>
+  {["Early Detection", "ML Analysis", "Fast Results", "User Friendly"].map((item, index) => (
+    <motion.div
+      key={index}
+      className="card"
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ delay: index * 0.2 }}
+    >
+      {item}
+    </motion.div>
+  ))}
+    </motion.div>
