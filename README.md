@@ -254,54 +254,54 @@ healthcare-risk-prediction/
 
 ## Login Page
 
-![Login](screenshots/login.jpeg)
+![Login](Screenshots/login.jpeg)
 
 ---
 
 ## Register Page
 
-![Register](screenshots/register.jpeg)
+![Register](Screenshots/register.jpeg)
 
 ---
 
 ## Home Page
 
-![Home](screenshots/home.jpeg)
+![Home](Screenshots/home.jpeg)
 
 ---
 ## ☀️ Light Mode
 
-![Light Mode](screenshots/light-mode-home.jpeg)
+![Light Mode](Screenshots/light-mode-home.jpeg)
 
 ---
 
 ## Dashboard
 
-![Dashboard](screenshots/dashboard.jpeg)
+![Dashboard](Screenshots/dashboard.jpeg)
 
 ---
 
 ## ☀️ Light Mode Dashboard
 
-![Light Mode Dashboard](screenshots/light-mode-dashboard.jpeg)
+![Light Mode Dashboard](Screenshots/light-mode-dashboard.jpeg)
 
 ---
 
 ## Prediction Page
 
-![Prediction](screenshots/prediction.jpeg)
+![Prediction](Screenshots/prediction.jpeg)
 
 ---
 
 ## Patient Management
 
-![Patient Management](screenshots/patient-management.jpeg)
+![Patient Management](Screenshots/patient-management.jpeg)
 
 ---
 
 ## Prediction History
 
-![Prediction History](screenshots/prediction-history.jpeg)
+![Prediction History](Screenshots/prediction-history.jpeg)
 
 ---
 
