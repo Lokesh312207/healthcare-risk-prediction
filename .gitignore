@@ -1,4 +1,37 @@
+# Node
 node_modules/
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Environment
 .env
+
+# Build
+build/
+dist/
+
+# Logs
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python cache
+*.pyo
+
+# React cache
+.cache/
+
+# Coverage
+coverage/
+
+# Temporary
+*.tmp
