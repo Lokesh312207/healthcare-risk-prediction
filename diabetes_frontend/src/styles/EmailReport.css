@@ -1,0 +1,70 @@
+.email-report-inline{
+
+  display:flex;
+
+  gap:15px;
+
+  align-items:center;
+
+}
+
+.email-inline-input{
+
+  width:280px;
+
+  height:52px;
+
+  padding:0 18px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:14px;
+
+  background:#102347;
+
+  color:white;
+
+  font-size:16px;
+
+}
+
+.email-inline-input::placeholder{
+
+  color:#b8c7e0;
+
+}
+
+.email-inline-btn{
+
+  height:52px;
+
+  padding:0 28px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:linear-gradient(
+    135deg,
+    #18b8ff,
+    #0077ff
+  );
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.email-inline-btn:hover{
+
+  transform:translateY(-2px);
+
+}

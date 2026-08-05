@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+
+  --bg:#07111f;
+
+  --bg-secondary:#0f1c2e;
+
+  --card:#132238;
+
+  --text:#ffffff;
+
+  --para:#cfcfcf;
+
+  --primary:#00c6ff;
+
+  --secondary:#1d3557;
+
+  --border:rgba(255,255,255,0.08);
+
+  --shadow:rgba(0,198,255,0.15);
+
+  --danger:#ff5252;
+
+  --success:#00e676;
+}
+
+/* LIGHT MODE */
+
+[data-theme="light"]{
+
+  --bg:#f5f7fb;
+
+  --bg-secondary:#edf4ff;
+
+  --card:#ffffff;
+
+  --text:#111111;
+
+  --para:#444444;
+
+  --primary:#0077ff;
+
+  --secondary:#dbeafe;
+
+  --border:rgba(0,0,0,0.08);
+
+  --shadow:rgba(0,0,0,0.08);
+
+  --danger:#e53935;
+
+  --success:#00c853;
+}
+
+/* RESET */
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+  transition:
+  background 0.4s,
+  color 0.4s,
+  border 0.4s;
+}
+
+/* HTML */
+
+html{
+  scroll-behavior:smooth;
+}
+
+/* BODY */
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:var(--bg);
+
+  color:var(--text);
+
+  overflow-x:hidden;
+
+  transition:
+  background 0.4s,
+  color 0.4s;
+}
+
+/* ROOT */
+
+#root{
+  min-height:100vh;
+}
+
+/* SECTION */
+
+section{
+
+  padding-left:8%;
+
+  padding-right:8%;
+
+  padding-top:40px;
+
+  padding-bottom:40px;
+}
+
+/* HEADINGS */
+
+h1,h2,h3,h4,h5,h6{
+  color:var(--text);
+}
+
+/* PARAGRAPH */
+
+p{
+
+  color:var(--para);
+
+  line-height:1.8;
+}
+
+/* INPUTS */
+
+button,
+input,
+select,
+textarea{
+
+  font-family:'Poppins',sans-serif;
+}
+
+/* LINKS */
+
+a{
+  text-decoration:none;
+}
+
+/* COMMON CARDS */
+
+.card,
+.dashboard-card,
+.predict-card,
+.tech-card,
+.chart-card,
+.insight-card,
+.step-card,
+.service-card,
+.patient-section,
+.table-wrapper,
+.auth-card,
+.info-box{
+
+  background:var(--card);
+
+  border:1px solid var(--border);
+
+  box-shadow:0 10px 30px var(--shadow);
+
+  transition:0.4s;
+}
+
+/* HOVER */
+
+.card:hover,
+.dashboard-card:hover,
+.predict-card:hover,
+.tech-card:hover{
+
+  transform:translateY(-8px);
+}
+
+/* INPUT */
+
+input,
+select,
+textarea{
+
+  background:var(--bg-secondary);
+
+  color:var(--text);
+
+  border:1px solid var(--border);
+
+  border-radius:14px;
+
+  padding:15px;
+
+  width:100%;
+}
+
+input::placeholder,
+textarea::placeholder{
+
+  color:var(--para);
+}
+
+/* BUTTON */
+
+button{
+
+  border:none;
+
+  background:linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.4s;
+}
+
+button:hover{
+
+  transform:translateY(-4px);
+
+  box-shadow:0 10px 20px rgba(0,198,255,0.2);
+}
+
+/* TABLE */
+
+table{
+
+  background:var(--card);
+
+  color:var(--text);
+}
+
+thead{
+
+  background:var(--bg-secondary);
+}
+
+tr{
+
+  border-color:var(--border);
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+  background:var(--card) !important;
+}
+
+.sidebar-logo,
+.sidebar ul li,
+.sidebar-toggle{
+
+  color:var(--text) !important;
+}
+
+/* NAVBAR */
+
+.navbar{
+
+  background:var(--card) !important;
+
+  border-bottom:1px solid var(--border);
+}
+
+.logo,
+.nav-links a,
+.menu-toggle{
+
+  color:var(--text) !important;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-track{
+  background:var(--bg);
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:var(--primary);
+
+  border-radius:10px;
+}

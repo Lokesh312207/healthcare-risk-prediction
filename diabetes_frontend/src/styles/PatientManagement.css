@@ -1,0 +1,79 @@
+.patient-container{
+  padding:30px;
+  min-height:100vh;
+}
+
+.patient-title{
+  text-align:center;
+  color:#00d4ff;
+  margin-bottom:20px;
+  font-size:40px;
+}
+
+.patient-form{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  max-width:900px;
+  margin:auto;
+}
+
+.patient-form input{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+}
+
+.patient-btn{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#00d4ff;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.patient-records-title{
+  text-align:center;
+  margin-top:40px;
+  color:#00d4ff;
+}
+
+.patient-table{
+  width:100%;
+  margin-top:20px;
+  border-collapse:collapse;
+}
+
+.patient-table th{
+  background:#00d4ff;
+  color:white;
+  padding:12px;
+}
+
+.patient-table td{
+  padding:12px;
+  text-align:center;
+  border-bottom:1px solid #ddd;
+}
+
+.patient-table tr:hover{
+  background:rgba(255,255,255,0.1);
+}
+.search-input {
+
+  width: 100%;
+
+  padding: 15px;
+
+  margin-bottom: 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  outline: none;
+}

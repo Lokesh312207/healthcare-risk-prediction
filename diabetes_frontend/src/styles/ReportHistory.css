@@ -1,0 +1,51 @@
+.report-history{
+
+  margin-top:40px;
+
+  background:var(--card);
+
+  padding:30px;
+
+  border-radius:25px;
+
+  border:1px solid var(--border);
+
+  box-shadow:
+  0 15px 40px var(--shadow);
+
+}
+.report-history h2{
+
+  color:var(--text);
+
+  margin-bottom:25px;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.report-item{
+
+  background:#071739;
+
+  padding:20px;
+
+  border-radius:15px;
+
+  margin-top:20px;
+
+  color:white;
+
+}   
+.report-item p{
+
+  margin:8px 0;
+
+  font-size:1rem;
+}
+
+[data-theme="light"] .report-item{
+
+  background:#2563eb;
+}

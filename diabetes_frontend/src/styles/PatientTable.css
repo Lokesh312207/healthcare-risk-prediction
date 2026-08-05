@@ -1,0 +1,143 @@
+.patient-section{
+
+  margin-top:40px;
+}
+
+/* TOP */
+
+.patient-top{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  gap:20px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:25px;
+}
+
+.patient-top h2{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  color:var(--text);
+}
+
+/* SEARCH */
+
+.search-box{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  background:var(--card);
+
+  border:1px solid var(--border);
+
+  padding:12px 18px;
+
+  border-radius:14px;
+}
+
+.search-box input{
+
+  border:none;
+
+  outline:none;
+
+  background:transparent;
+
+  color:var(--text);
+}
+
+/* TABLE */
+
+.table-wrapper{
+
+  overflow-x:auto;
+
+  background:var(--card);
+
+  border-radius:25px;
+
+  border:1px solid var(--border);
+
+  box-shadow:0 10px 30px var(--shadow);
+}
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+}
+
+thead{
+
+  background:var(--bg-secondary);
+}
+
+th,
+td{
+
+  padding:18px;
+
+  text-align:left;
+
+  color:var(--text);
+}
+
+tr{
+
+  border-bottom:1px solid var(--border);
+}
+
+/* BADGES */
+
+.high-risk{
+
+  background:#ff5252;
+
+  color:white;
+
+  padding:8px 14px;
+
+  border-radius:20px;
+
+  font-size:0.85rem;
+}
+
+.low-risk{
+
+  background:#00c853;
+
+  color:white;
+
+  padding:8px 14px;
+
+  border-radius:20px;
+
+  font-size:0.85rem;
+}
+
+/* EMPTY */
+
+.empty-row{
+
+  text-align:center;
+
+  padding:30px;
+
+  color:var(--para);
+}
